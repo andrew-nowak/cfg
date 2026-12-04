@@ -130,11 +130,6 @@ if [ -d "$HOME/.rbenv" ]; then
   eval "$(rbenv init -)"
 fi
 
-# rustup
-if [ -d "$HOME/.cargo" -a -e "$HOME/.cargo/env" ]; then
-  . $HOME/.cargo/env
-fi
-
 if [ -d "$HOME/go/bin" ]; then
   export PATH="$HOME/go/bin:$PATH"
   export GOPATH="$HOME/go"
@@ -146,6 +141,10 @@ fi
 
 if [ -d "$HOME/.cabal/bin" ]; then
   export PATH="$HOME/.cabal/bin:$PATH"
+fi
+
+if [ -d "/opt/homebrew/opt/rustup/bin" ]; then
+  export PATH="/opt/homebrew/opt/rustup/bin:$PATH"
 fi
 
 # opam configuration
