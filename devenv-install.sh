@@ -22,6 +22,7 @@ config checkout
 config config status.showUntrackedFiles no
 
 sudo apt update
+sudo apt upgrade -y
 sudo apt install -y neovim fzf ripgrep starship tree-sitter-cli
 
 # coursier doesn't have a usable ubuntu package atm :(
